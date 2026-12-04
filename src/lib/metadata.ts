@@ -23,6 +23,9 @@ export function pageMetadata({
       description,
       type: "website",
       siteName: SITE_NAME,
+      // The site-wide preview card (src/app/opengraph-image.png), repeated for the same reason.
+      images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: SITE_NAME }],
     },
+    twitter: { card: "summary_large_image" },
   };
 }

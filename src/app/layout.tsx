@@ -15,6 +15,8 @@ const sourceSerif4 = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
+  // Link previews need absolute image URLs (see opengraph-image.png).
+  metadataBase: new URL("https://www.alstonhsu.ca"),
   title: { default: "Alston Hsu", template: "%s | Alston Hsu" },
   description:
     "An aspiring product designer from Vancouver, formerly psychology and commerce, now designing UI/UX with both in mind.",
