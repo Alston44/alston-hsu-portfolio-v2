@@ -7,7 +7,7 @@ import Logo from "./Logo";
 const NAV_LINKS = [
   { label: "Work", href: "/#work" },
   { label: "About", href: "/about" },
-  { label: "Resume", href: "/Alston-Hsu-Resume.pdf", external: true },
+  { label: "Resume", href: "/Alston_Hsu_Resume.pdf", external: true },
 ];
 
 const glass =
