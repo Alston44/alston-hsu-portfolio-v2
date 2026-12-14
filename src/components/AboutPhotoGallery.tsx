@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { ClaudeLogo, FigmaLogo } from "./ToolLogos";
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 
 // A fan of same-size prints that behaves like a deck of cards. The prints sit in a smooth
@@ -37,18 +38,8 @@ const index =
 const START = 600; // ms before the first print starts to open
 const DELAY_STEP = 130; // ms between prints, left to right
 
-// Small inline icons for the middle of the chips: tool logos, a dumbbell and a basketball. Drawn here as plain
+// Small inline icons for the middle of the chips: tool logos (shared, see ToolLogos), a dumbbell and a basketball. Drawn as plain
 // SVG so there is nothing extra to download.
-const FigmaLogo = (
-  <svg viewBox="0 0 38 57" className="size-full" aria-hidden>
-    <path fill="#1ABCFE" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" />
-    <path fill="#0ACF83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z" />
-    <path fill="#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" />
-    <path fill="#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" />
-    <path fill="#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" />
-  </svg>
-);
-
 const DumbbellIcon = (
   <svg viewBox="0 0 24 24" className="size-full" aria-hidden>
     <g fill="#1d2433">
@@ -67,26 +58,6 @@ const VSCodeLogo = (
       fill="#007ACC"
       d="M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448v10.896z"
     />
-  </svg>
-);
-
-// A simplified Claude spark: twelve rounded rays of slightly different lengths.
-const ClaudeLogo = (
-  <svg viewBox="0 0 24 24" className="size-full" aria-hidden>
-    <g stroke="#D97757" strokeWidth="2.6" strokeLinecap="round">
-      <line x1="12.00" y1="10.40" x2="12.00" y2="2.40" />
-      <line x1="12.80" y1="10.61" x2="15.90" y2="5.25" />
-      <line x1="13.39" y1="11.20" x2="19.97" y2="7.40" />
-      <line x1="13.60" y1="12.00" x2="19.40" y2="12.00" />
-      <line x1="13.39" y1="12.80" x2="20.31" y2="16.80" />
-      <line x1="12.80" y1="13.39" x2="15.90" y2="18.75" />
-      <line x1="12.00" y1="13.60" x2="12.00" y2="21.20" />
-      <line x1="11.20" y1="13.39" x2="8.40" y2="18.24" />
-      <line x1="10.61" y1="12.80" x2="3.69" y2="16.80" />
-      <line x1="10.40" y1="12.00" x2="4.20" y2="12.00" />
-      <line x1="10.61" y1="11.20" x2="4.03" y2="7.40" />
-      <line x1="11.20" y1="10.61" x2="8.30" y2="5.59" />
-    </g>
   </svg>
 );
 
