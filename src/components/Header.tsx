@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
 import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import Logo from "./Logo";
 
 const NAV_LINKS = [
@@ -15,6 +16,30 @@ const glass =
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+  const router = useRouter();
+
+  // The logo glides back to the top instead of jumping. On the home page that is the whole
+  // job; from any other page it scrolls up first, then goes home once it lands (a short
+  // timeout covers browsers without `scrollend`). Modified clicks (new tab) and visitors who
+  // prefer reduced motion keep the plain link.
+  const goHome = (e: MouseEvent<HTMLAnchorElement>) => {
+    setOpen(false);
+    const plainClick = e.button === 0 && !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey);
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!plainClick || reduceMotion || window.scrollY < 8) return;
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (pathname === "/") return;
+    let gone = false;
+    const go = () => {
+      if (gone) return;
+      gone = true;
+      router.push("/");
+    };
+    window.addEventListener("scrollend", go, { once: true });
+    window.setTimeout(go, 700);
+  };
 
   useEffect(() => {
     if (!open) return;
@@ -34,7 +59,7 @@ export default function Header() {
           <Link
             href="/"
             aria-label="Alston Hsu, home"
-            onClick={() => setOpen(false)}
+            onClick={goHome}
           >
             <Logo animate className="size-11" />
           </Link>

@@ -7,7 +7,7 @@ import { SEND_IN_THEIR_TIME_CARD } from "@/lib/sendInTheirTimeCard";
 
 export default function ProjectGrid() {
   return (
-    <section id="work" className="scroll-mt-19 px-6 pt-10 pb-6 sm:px-8 sm:pb-8 xl:px-16">
+    <section id="work" className="stagger-in [--i:8] scroll-mt-19 px-6 pt-10 pb-6 sm:px-8 sm:pb-8 xl:px-16">
       <ProjectStack>
         <ProjectCard
           href="/work/heiltsuk"
