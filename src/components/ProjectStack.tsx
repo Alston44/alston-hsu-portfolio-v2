@@ -176,7 +176,7 @@ export default function ProjectStack({ children }: { children: ReactNode }) {
             }}
             style={{ top: BASE_TOP + i * PEEK }}
             onFocus={() => reveal(i)}
-            className="sticky origin-top rounded-card bg-white will-change-transform [&_[data-card-media]]:max-h-[max(300px,calc(100svh-340px))]"
+            className="page-grain sticky origin-top rounded-card bg-white will-change-transform [&_[data-card-media]]:max-h-[max(300px,calc(100svh-340px))]"
           >
             {child}
             <span

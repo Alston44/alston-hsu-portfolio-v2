@@ -153,7 +153,7 @@ export function AvailHero() {
 
 export default function AvailCaseStudy() {
   return (
-    <div className="relative bg-white px-6 pt-15 pb-6 sm:px-8 sm:pb-8 xl:px-16">
+    <div className="page-grain relative bg-white px-6 pt-15 pb-6 sm:px-8 sm:pb-8 xl:px-16">
       <div className="page-fade-in relative mx-auto flex max-w-320 flex-col gap-16 sm:gap-20 xl:gap-24">
         {/* Section pill: floats at the bottom centre of the screen (see CaseStudyToc). */}
         <CaseStudyToc iconDir="/images/projects/heiltsuk" links={TOC_LINKS} />

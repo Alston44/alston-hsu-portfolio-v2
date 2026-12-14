@@ -22,9 +22,23 @@
   --radius-card: 12px;
 }
 
+/*
+ * Faint paper-like grain behind every page. Tiled SVG noise drawn as dark speckle (alpha only),
+ * on the page background, so images and text sit above it untouched. The strength is in the
+ * last row of feColorMatrix ("0.12 -0.05"): raise the first number for more grain.
+ * Anything with its own solid white background needs the page-grain class to match.
+ */
+:root {
+  --page-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 -0.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
 body {
-  background: var(--background);
+  background: var(--background) var(--page-grain);
   color: var(--foreground);
+}
+
+.page-grain {
+  background-image: var(--page-grain);
 }
 
 /*
