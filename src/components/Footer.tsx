@@ -27,7 +27,7 @@ export default function Footer() {
                 href={href}
                 target={external ? "_blank" : undefined}
                 rel={external ? "noopener noreferrer" : undefined}
-                className="text-[16px] leading-[21px] text-black/75 transition-colors duration-300 ease-out hover:text-black"
+                className="text-[14px] leading-[21px] md:text-[16px] text-black/75 transition-colors duration-300 ease-out hover:text-black"
               >
                 {label}
               </Link>

@@ -141,7 +141,7 @@ export default function Header() {
                   target={external ? "_blank" : undefined}
                   rel={external ? "noopener noreferrer" : undefined}
                   onClick={() => setOpen(false)}
-                  className="block text-base text-black/75"
+                  className="block text-[14px] text-black/75"
                   style={{ fontVariationSettings: '"wdth" 100' }}
                 >
                   {label}
