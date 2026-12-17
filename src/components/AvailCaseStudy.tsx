@@ -195,6 +195,7 @@ export default function AvailCaseStudy() {
                   <p>1 Developer</p>
                 </MetaColumn>
                 <MetaColumn label="Tools">
+                  <p>Figma</p>
                   <p>React Native</p>
                   <p>Expo</p>
                   <p>Anthropic Claude API</p>
