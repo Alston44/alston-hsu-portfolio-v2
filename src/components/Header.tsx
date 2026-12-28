@@ -69,6 +69,7 @@ export default function Header() {
               <li key={label}>
                 <Link
                   href={href}
+                  prefetch={external ? false : undefined}
                   target={external ? "_blank" : undefined}
                   rel={external ? "noopener noreferrer" : undefined}
                   className="text-[16px] leading-[21px] text-black/75 transition-colors duration-300 ease-out hover:text-black"
@@ -138,6 +139,7 @@ export default function Header() {
               <li key={label}>
                 <Link
                   href={href}
+                  prefetch={external ? false : undefined}
                   target={external ? "_blank" : undefined}
                   rel={external ? "noopener noreferrer" : undefined}
                   onClick={() => setOpen(false)}
