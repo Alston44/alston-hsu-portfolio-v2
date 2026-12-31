@@ -26,6 +26,7 @@ export default function ProjectGrid() {
             />
           }
         />
+        <ProjectCard {...SEND_IN_THEIR_TIME_CARD} />
         <ProjectCard
           href="/work/avail"
           title="An app that helps BC Students Claim the Benefits they're unaware of."
@@ -52,7 +53,6 @@ export default function ProjectGrid() {
             />
           }
         />
-        <ProjectCard {...SEND_IN_THEIR_TIME_CARD} />
         <ProjectCard
           href="/work/firewatch"
           title="A wildfire alert app built to guide action, not just relay information."

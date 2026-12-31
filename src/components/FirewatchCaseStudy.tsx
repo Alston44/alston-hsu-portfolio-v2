@@ -68,6 +68,7 @@ const OTHER_WORKS = [
       />
     ),
   },
+  SEND_IN_THEIR_TIME_CARD,
   {
     href: "/work/avail",
     title:
@@ -95,7 +96,6 @@ const OTHER_WORKS = [
       />
     ),
   },
-  SEND_IN_THEIR_TIME_CARD,
   {
     href: "/#work",
     title:
